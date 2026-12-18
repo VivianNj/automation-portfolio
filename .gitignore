@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+token*.json
+.DS_Store

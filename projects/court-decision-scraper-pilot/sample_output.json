@@ -1,0 +1,41 @@
+[
+  {
+    "court": "Supreme Court of Canada",
+    "source_id": "21375",
+    "title": "Taylor v. Newfoundland and Labrador - 2026 SCC 5 - 2026-02-13",
+    "neutral_citation": "2026 SCC 5",
+    "decision_date": "2026-02-13",
+    "file_numbers": [
+      "40952"
+    ],
+    "judges": [
+      "Wagner, Richard",
+      "Karakatsanis, Andromache",
+      "Côté, Suzanne"
+    ],
+    "language": "en",
+    "source_url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/21375/index.do",
+    "date_modified": "2026-02-13",
+    "collected_at": "2026-12-18T01:14:13.283448+00:00",
+    "dedupe_key": "Supreme Court of Canada|2026 SCC 5|en",
+    "blob_path": "raw/court=scc/year=2026/2026-SCC-5-en.html"
+  },
+  {
+    "court": "Supreme Court of Canada",
+    "source_id": "2674",
+    "title": "Fales v. Canada Permanent Trust Co. - [1977] 2 SCR 302 - 1976-10-05",
+    "neutral_citation": null,
+    "decision_date": "1976-10-05",
+    "file_numbers": [],
+    "judges": [
+      "Martland, Ronald",
+      "Ritchie, Roland Almon"
+    ],
+    "language": "en",
+    "source_url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/2674/index.do",
+    "date_modified": "2026-02-04",
+    "collected_at": "2026-12-18T01:14:13.283448+00:00",
+    "dedupe_key": "Supreme Court of Canada|2674|en",
+    "blob_path": "raw/court=scc/year=1976/2674-en.html"
+  }
+]
